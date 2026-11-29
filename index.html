@@ -128,7 +128,8 @@ const tools=[
 {name:"GCFGlobal",cat:"Learning",desc:"Learn computer basics, software, internet skills and everyday digital tasks through beginner-friendly tutorials. Lessons are suitable for independent practice.",url:"https://edu.gcfglobal.org",domain:"gcfglobal.org",pricing:'Free'},
 {name:"Project Gutenberg",cat:"Learning",desc:"Read and download a large collection of ebooks that are in the public domain in the United States. Copyright status can differ in other countries.",url:"https://www.gutenberg.org",domain:"gutenberg.org",pricing:'Free'},
 {name:"Game Jolt",cat:"Entertainment",desc:"Discover independent games, creator projects and community updates. Review downloads, system requirements and creator information before installing anything.",url:"https://gamejolt.com",domain:"gamejolt.com",pricing:'Free'},
-{name:"Radio Garden",cat:"Entertainment",desc:"Explore radio stations from different locations through an interactive globe. Station availability depends on broadcaster streams and regional access.",url:"https://radio.garden",domain:"radio.garden",pricing:'Free'}
+{name:"Radio Garden",cat:"Entertainment",desc:"Explore radio stations from different locations through an interactive globe. Station availability depends on broadcaster streams and regional access.",url:"https://radio.garden",domain:"radio.garden",pricing:'Free'},
+{name:"MDSAI",cat:"AI",desc:"Open MDSAI, your AI workspace for AI chat, web search and website research.",url:"https://mdsorbit.github.io/MDSAI/",domain:"mdsorbit.github.io",pricing:"Free"}
 ];
 let active='All',saved=[],savedMode=false;
 try{const stored=JSON.parse(localStorage.getItem('orbitSaved')||'[]');if(Array.isArray(stored))saved=stored.filter(x=>typeof x==='string')}catch(e){saved=[];}
