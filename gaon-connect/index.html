@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1724">
+<meta name="description" content="Balrampur aur aas-paas ke gaon ke liye local dukaan, kaam aur services directory.">
+<title>MDS Gaon Connect — Gaon ki zaroorat, ek jagah</title>
+<style>
+:root{--bg:#08131f;--panel:#102235;--panel2:#142b40;--line:#24435b;--text:#f3f8fc;--muted:#a5b8c8;--green:#8de0b0;--mint:#c2f5d5;--gold:#f2c879;--blue:#9dc9f5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1d4053 0,transparent 55%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1050px,calc(100% - 28px));margin:auto}.top{position:sticky;top:0;z-index:10;background:#08131feF;border-bottom:1px solid #ffffff15;backdrop-filter:blur(14px)}.nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.4px}.logo{width:37px;height:37px;border-radius:12px;background:linear-gradient(145deg,#c2f5d5,#56b98a);color:#082018;display:grid;place-items:center;font-size:20px}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0}.loc{font-size:12px;color:var(--mint);border:1px solid #2b624c;background:#143a2d;padding:8px 11px;border-radius:30px}.hero{padding:38px 0 24px}.eyebrow{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:800}.hero h1{font-size:clamp(29px,7vw,49px);line-height:1.12;letter-spacing:-1.4px;margin:10px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);line-height:1.65;max-width:650px;margin:0}.search{display:flex;gap:8px;margin:22px 0 12px}.search input{min-width:0;flex:1;background:#102235;border:1px solid var(--line);border-radius:13px;padding:14px;color:white;outline:none}.search input:focus{border-color:#7ed6a4}.btn{border:0;border-radius:12px;padding:12px 16px;background:var(--green);color:#082016;font-weight:800}.btn.secondary{background:#1a354b;color:#e8f3fa;border:1px solid #31536b}.btn.gold{background:var(--gold);color:#2b1b00}.quick{display:flex;gap:8px;overflow:auto;padding:5px 0 13px;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid var(--line);background:#102235;color:#d9e7f0;padding:8px 12px;border-radius:30px;font-size:12px}.chip.active{background:#1d4937;border-color:#4b9a71;color:#d6ffe4}.section{padding:19px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin-bottom:13px}.head h2{font-size:20px;margin:0;letter-spacing:-.4px}.head p{margin:4px 0 0;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.tile{border:1px solid var(--line);background:linear-gradient(145deg,#132b40,#0e1e2d);border-radius:16px;padding:16px;text-align:left;color:var(--text);min-height:125px}.tile:active{transform:scale(.985)}.ico{width:42px;height:42px;border-radius:13px;background:#1d3d4e;display:grid;place-items:center;font-size:22px;margin-bottom:11px}.tile b{display:block;font-size:14px}.tile small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.notice{border:1px solid #66532e;background:#342b1a;color:#f7e4b8;padding:12px 14px;border-radius:13px;font-size:12px;line-height:1.55}.empty{border:1px dashed #3b5a70;background:#0e2030;border-radius:16px;padding:22px;text-align:center;color:var(--muted);line-height:1.6}.empty strong{color:var(--text);display:block;margin-bottom:6px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.action{border:1px solid var(--line);background:#102235;border-radius:15px;padding:16px}.action h3{font-size:15px;margin:0 0 6px}.action p{color:var(--muted);font-size:12px;line-height:1.5;margin:0 0 13px}.formbox{display:none;border:1px solid var(--line);background:#0e2030;border-radius:16px;padding:16px;margin-top:12px}.formbox.open{display:block}.formbox h3{margin:0 0 12px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:var(--muted)}.field input,.field select,.field textarea{width:100%;border:1px solid #31516a;background:#091825;color:white;border-radius:10px;padding:11px;outline:none}.field textarea{min-height:75px;resize:vertical}.hint{color:var(--muted);font-size:11px;line-height:1.5;margin:10px 0}.foot{border-top:1px solid #ffffff15;padding:22px 0 35px;margin-top:20px;color:var(--muted);font-size:11px;line-height:1.6}.foot b{color:#eaf5f7}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#e0f9e9;color:#092316;border-radius:30px;padding:10px 16px;font-size:12px;font-weight:700;display:none;z-index:30;max-width:90%;text-align:center}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:120px;padding:13px}.actions{grid-template-columns:1fr}.hero{padding-top:30px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.loc{font-size:10px;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav"><div class="brand"><div class="logo">गाँ</div><div>MDS Gaon Connect<small>Gaon ki zaroorat, ek jagah</small></div></div><div class="loc">📍 Balrampur, UP</div></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">LOCAL SERVICES • LOCAL BUSINESS</div>
+<h1>अपने गाँव की <span>हर ज़रूरत</span>,<br>अब एक जगह।</h1>
+<p>दुकान, खेती के काम, मरम्मत और आसपास की सेवाएँ खोजें। अपने गाँव के भरोसेमंद सेवा देने वालों को एक जगह लाने की शुरुआत।</p>
+<div class="search"><input id="q" type="search" placeholder="जैसे: ट्रैक्टर, खाद, मोबाइल रिपेयर..." aria-label="सेवा खोजें"><button class="btn" id="searchBtn">खोजें</button></div>
+<div class="quick" id="quick"><button class="chip active" data-cat="all">सभी</button><button class="chip" data-cat="agri">खेती</button><button class="chip" data-cat="repair">मरम्मत</button><button class="chip" data-cat="shop">दुकान</button><button class="chip" data-cat="transport">वाहन</button><button class="chip" data-cat="other">अन्य</button></div>
+</section>
+<section class="section"><div class="head"><div><h2>किस तरह की सेवा चाहिए?</h2><p>श्रेणी चुनकर अपनी जरूरत बताएं</p></div></div>
+<div class="grid" id="categories">
+<button class="tile" data-cat="agri"><div class="ico">🌾</div><b>खेती-किसानी</b><small>ट्रैक्टर, जुताई, खाद-बीज</small></button>
+<button class="tile" data-cat="repair"><div class="ico">🔧</div><b>मरम्मत</b><small>मोबाइल, बिजली, पंप</small></button>
+<button class="tile" data-cat="shop"><div class="ico">🏪</div><b>दुकानें</b><small>किराना और जरूरी सामान</small></button>
+<button class="tile" data-cat="transport"><div class="ico">🚜</div><b>वाहन और ढुलाई</b><small>ट्रैक्टर-ट्रॉली, पिकअप</small></button>
+<button class="tile" data-cat="home"><div class="ico">🏠</div><b>घर की सेवाएँ</b><small>प्लंबर, मिस्त्री, इलेक्ट्रिशियन</small></button>
+<button class="tile" data-cat="other"><div class="ico">🤝</div><b>अन्य मदद</b><small>अपनी जरूरत बताएं</small></button>
+</div></section>
+<section class="section"><div class="head"><div><h2>आसपास की सेवाएँ</h2><p id="resultLabel">नई verified listings जोड़ी जा रही हैं</p></div></div><div class="empty" id="empty"><strong>अभी कोई स्थानीय सेवा सत्यापित नहीं है।</strong>गलत दुकान या नकली नंबर दिखाने के बजाय, हम पहले असली सेवा देने वालों की जानकारी जोड़ेंगे। नीचे से अपनी जरूरत या अपनी दुकान की जानकारी भेजें।</div><div id="results" class="grid" hidden></div></section>
+<section class="section"><div class="head"><div><h2>Gaon Connect से जुड़ें</h2><p>ग्राहक बनें या अपनी सेवा दर्ज कराएं</p></div></div>
+<div class="actions">
+<div class="action"><h3>🙋 मुझे सेवा चाहिए</h3><p>अपना गाँव और जरूरत लिखें। आपकी मांग को स्थानीय सेवा सूची में जोड़ने के लिए भेजें।</p><button class="btn secondary" id="needBtn">सेवा की मांग भेजें</button></div>
+<div class="action"><h3>🏪 मेरी दुकान / सेवा जोड़ें</h3><p>दुकानदार, किसान सेवा प्रदाता और स्थानीय कामगार अपनी जानकारी भेज सकते हैं।</p><button class="btn" id="sellerBtn">मुफ्त में जानकारी जोड़ें</button></div>
+</div>
+<div class="formbox" id="formbox"><h3 id="formTitle">जानकारी भरें</h3><form id="leadForm"><div class="fields">
+<div class="field"><label for="name">आपका नाम *</label><input id="name" required maxlength="60" placeholder="नाम"></div>
+<div class="field"><label for="village">गाँव *</label><input id="village" required maxlength="60" placeholder="अपने गाँव का नाम"></div>
+<div class="field"><label for="phone">मोबाइल नंबर *</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का नंबर"></div>
+<div class="field"><label for="kind">श्रेणी *</label><select id="kind" required><option value="">चुनें</option><option>खेती-किसानी</option><option>मरम्मत</option><option>दुकान</option><option>वाहन और ढुलाई</option><option>घर की सेवाएँ</option><option>अन्य</option></select></div>
+<div class="field full"><label for="details">जरूरत या सेवा का विवरण *</label><textarea id="details" required maxlength="400" placeholder="क्या सेवा चाहिए / आप कौन-सी सेवा देते हैं?"></textarea></div>
+</div><p class="hint">यह शुरुआती MVP है। बटन दबाने पर आपके फोन का Share विकल्प खुलेगा। अपनी जानकारी WhatsApp पर खुद भेजें। अभी जानकारी अपने आप वेबसाइट पर प्रकाशित नहीं होती।</p><button class="btn" type="submit">फोन से जानकारी शेयर करें</button> <button class="btn secondary" type="button" id="cancelBtn">रद्द करें</button></form></div>
+</section>
+<div class="notice">ध्यान दें: अभी यह शुरुआती परीक्षण संस्करण है। किसी भी दुकान, सेवा, कीमत या सरकारी योजना की पुष्टि किए बिना उसे verified नहीं दिखाया जाएगा।</div>
+</main>
+<footer class="foot"><div class="wrap"><b>MDS Gaon Connect</b><br>स्थानीय लोगों और स्थानीय कारोबार को जोड़ने की पहल।<br>Balrampur, Uttar Pradesh · जानकारी साझा करने से पहले संबंधित व्यक्ति की अनुमति लें।</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id);let selected='all',mode='need';
+const labels={all:'सभी सेवाएँ',agri:'खेती-किसानी',repair:'मरम्मत',shop:'दुकान',transport:'वाहन और ढुलाई',home:'घर की सेवाएँ',other:'अन्य'};
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2800)}
+function choose(cat){selected=cat;$('quick').querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.cat===cat));$('resultLabel').textContent=labels[cat]+' · नई verified listings जोड़ी जा रही हैं';$('empty').style.display='block';$('results').hidden=true}
+$('quick').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b)choose(b.dataset.cat)});
+$('categories').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){choose(b.dataset.cat);$('q').value=labels[b.dataset.cat];$('formbox').scrollIntoView({behavior:'smooth',block:'center'});openForm('need')}});
+function openForm(m){mode=m;$('formTitle').textContent=m==='seller'?'अपनी दुकान / सेवा की जानकारी':'अपनी जरूरत की जानकारी';$('details').placeholder=m==='seller'?'आप कौन-सी सेवा देते हैं, समय और उपलब्धता लिखें':'आपको कौन-सी सेवा चाहिए और कब चाहिए?';$('formbox').classList.add('open');$('formbox').scrollIntoView({behavior:'smooth',block:'center'})}
+$('needBtn').onclick=()=>openForm('need');$('sellerBtn').onclick=()=>openForm('seller');$('cancelBtn').onclick=()=>$('formbox').classList.remove('open');
+$('searchBtn').onclick=()=>{const q=$('q').value.trim();if(!q){toast('पहले सेवा का नाम लिखें');return}openForm('need');$('details').value='मुझे यह सेवा चाहिए: '+q};
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('searchBtn').click()});
+$('leadForm').addEventListener('submit',async e=>{e.preventDefault();const n=$('name').value.trim(),v=$('village').value.trim(),p=$('phone').value.trim(),k=$('kind').value,d=$('details').value.trim();const title=mode==='seller'?'नई दुकान / सेवा की जानकारी':'नई सेवा की मांग';const message='MDS Gaon Connect - '+title+'\nनाम: '+n+'\nगाँव: '+v+'\nमोबाइल: '+p+'\nश्रेणी: '+k+'\nविवरण: '+d+'\nकृपया संपर्क करके जानकारी सत्यापित करें।';try{if(navigator.share){await navigator.share({title:'MDS Gaon Connect',text:message})}else if(navigator.clipboard){await navigator.clipboard.writeText(message);toast('जानकारी कॉपी हो गई। अब WhatsApp में भेजें।')}else{window.prompt('इस संदेश को कॉपी करके WhatsApp में भेजें:',message)}$('formbox').classList.remove('open');$('leadForm').reset()}catch(err){if(err.name!=='AbortError')toast('शेयर नहीं हो पाया। दोबारा कोशिश करें।')}});
+</script>
+</body></html>
