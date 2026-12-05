@@ -1,14 +1,6 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-06",
-  "count": 56,
-  "categories": [
-    "AI",
-    "Design",
-    "Productivity",
-    "Learning",
-    "Entertainment"
-  ],
   "resources": [
     {
       "name": "ChatGPT",
