@@ -58,7 +58,7 @@ img{max-width:100%;height:auto}
 .tooltop .toollogo{display:flex!important;align-items:center!important;justify-content:center!important;visibility:visible!important;opacity:1!important;flex:0 0 42px!important;width:42px!important;height:42px!important}
 .tooltop .toollogo img{display:block!important;visibility:visible!important;opacity:1!important;width:29px!important;height:29px!important;object-fit:contain!important}
 </style></head><body>
-<header class="topbar"><div class="container nav"><a class="brand" href="index.html" aria-label="MDS ORBIT home"><span class="brandmark">✳</span><span>MDS <em>ORBIT</em></span></a><nav class="navlinks" id="navlinks"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="prompts.html">Prompts</a><a href="showcase.html">Design Showcase</a><a href="apps.html">Apps Hub</a><a href="ai.html">AI Universe</a><a href="mdsai/index.html">MDSAI</a><a href="learning.html">Learning Hub</a><a href="guides.html">Guides</a><a href="everyday.html">Everyday Tools</a><a href="document-tools.html">Document Tools</a><a href="office-tools.html">Office & File Tools</a><a href="image-tools.html">Image Tools</a><a href="#about">About</a></nav><div class="navright"><button class="navbtn" id="savedToggle" onclick="showSaved()" aria-pressed="false">♡ Saved <span id="savedCount">0</span></button><a class="navbtn primary" href="#discover">Explore Tools</a><button class="navbtn hamb" id="hamb" type="button" onclick="return toggleMobileMenu()" aria-label="Open navigation menu" aria-controls="navlinks" aria-expanded="false">☰ <span>Menu</span></button></div></div></header>
+<header class="topbar"><div class="container nav"><a class="brand" href="index.html" aria-label="MDS ORBIT home"><span class="brandmark">✳</span><span>MDS <em>ORBIT</em></span></a><nav class="navlinks" id="navlinks"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="prompts.html">Prompts</a><a href="showcase.html">Design Showcase</a><a href="apps.html">Apps Hub</a><a href="ai.html">AI Universe</a><a href="apis.html">API Explorer</a><a href="mdsai/index.html">MDSAI</a><a href="learning.html">Learning Hub</a><a href="guides.html">Guides</a><a href="everyday.html">Everyday Tools</a><a href="document-tools.html">Document Tools</a><a href="office-tools.html">Office & File Tools</a><a href="image-tools.html">Image Tools</a><a href="#about">About</a></nav><div class="navright"><button class="navbtn" id="savedToggle" onclick="showSaved()" aria-pressed="false">♡ Saved <span id="savedCount">0</span></button><a class="navbtn primary" href="#discover">Explore Tools</a><button class="navbtn hamb" id="hamb" type="button" onclick="return toggleMobileMenu()" aria-label="Open navigation menu" aria-controls="navlinks" aria-expanded="false">☰ <span>Menu</span></button></div></div></header>
 <main class="container">
 <section class="hero"><div class="announce"><i></i> THE DIGITAL UNIVERSE, DISCOVERED</div><h1>Everything digital.<br><span>One place to explore.</span></h1><p>Discover powerful AI tools, useful websites, creative apps, learning resources and digital experiences — carefully organised for curious minds.</p>
 <div class="searchbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="searchInput" placeholder="Search tools, apps, websites and more..." autocomplete="off"><button id="searchBtn">Search</button></div><div class="quicklinks">Popular: <button data-query="AI">AI assistants</button><button data-query="design">Design</button><button data-query="video">Video tools</button><button data-query="productivity">Productivity</button><button data-query="Free">Free</button><button data-query="Freemium">Freemium</button><button data-query="Paid">Paid</button><a class="pill" href="contact.html">Suggest a tool ↗</a></div></section>
@@ -67,7 +67,7 @@ img{max-width:100%;height:auto}
 <section class="section"><div class="sectionhead"><div><div class="eyebrow">Freshly added</div><h2>Latest Discoveries</h2></div><span class="more">Hand-picked resources</span></div><div class="toolgrid" id="latestGrid"></div></section>
 <section class="section"><div class="sectionhead"><div><div class="eyebrow">Loved by explorers</div><h2>Popular Platforms</h2></div><span class="more">Explore useful websites</span></div><div class="toolgrid" id="popularGrid"></div></section>
 <section class="section" id="categories"><div class="sectionhead"><div><div class="eyebrow">Your digital starting point</div><h2>Explore ORBIT Hubs</h2><p>Choose a space and find the tools you need.</p></div><a class="more" href="#discover">View all resources →</a></div><div class="categorygrid">
-<a class="category mdsai-launch" href="#mdsai" onclick="openMDSAI(event)"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4-2.4 7.1-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z"/><path d="m19 2 .6 1.8 1.9.7-1.9.7L19 7l-.6-1.8-1.9-.7 1.9-.7L19 2Z"/></svg></span><b>MDSAI</b><small>AI Chat, Web Search & Website Research</small></a><a class="category" href="ai.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 14.2 9.8 21.2 12l-7 2.2-2.2 7-2.2-7L2.8 12l7-2.2L12 2.8Z"/><path d="m19 2 .7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"/></svg></span><b>AI Universe</b><small>AI chat, image, video and voice</small></a><a class="category" href="apps.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></span><b>Apps Hub</b><small>Useful apps for daily life</small></a><a class="category" href="learning.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.5c3.8-1.3 6.9-.8 9.5 1.2v13c-2.6-2-5.7-2.5-9.5-1.2v-13Z"/><path d="M21.5 6.5c-3.8-1.3-6.9-.8-9.5 1.2v13c2.6-2 5.7-2.5 9.5-1.2v-13Z"/><path d="M6 10h2.5M6 13h3"/></svg></span><b>Learning Hub</b><small>Courses and practical skills</small></a><a class="category" href="guides.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.5-1 10.8-10.8a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/><path d="m14.8 6.7 3 3M4 20l4.5-1"/></svg></span><b>Practical Guides</b><small>Choose tools and use them safely</small></a><a class="category" href="document-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.8h8l4.5 4.5v13.9H6z"/><path d="M14 2.8v5h4.5M9 12h6M9 15.5h6M9 19h4"/></svg></span><b>Document Tools</b><small>PDF and document utilities</small></a><a class="category" href="office-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><b>Office & Files</b><small>Excel, Word and file tools</small></a><a class="category" href="image-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><b>Image Tools</b><small>Edit, resize and convert images</small></a><a class="category" href="everyday.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h2M14 19h2"/></svg></span><b>Everyday Tools</b><small>Simple tools for daily tasks</small></a><a class="category" href="prompts.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4-2.4 7.1-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z"/><path d="m19 2 .6 1.8L21.5 4.5l-1.9.7L19 7l-.6-1.8-1.9-.7 1.9-.7L19 2Z"/></svg></span><b>Prompt Library</b><small>Ideas for AI creativity</small></a><a class="category" href="showcase.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 9.5 9.5-9.5 9.5L2.5 12 12 2.5Z"/><path d="m12 7 5 5-5 5-5-5 5-5Z"/></svg></span><b>Design Showcase</b><small>Visual ideas and inspiration</small></a></div></section>
+<a class="category mdsai-launch" href="#mdsai" onclick="openMDSAI(event)"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4-2.4 7.1-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z"/><path d="m19 2 .6 1.8 1.9.7-1.9.7L19 7l-.6-1.8-1.9-.7 1.9-.7L19 2Z"/></svg></span><b>MDSAI</b><small>AI Chat, Web Search & Website Research</small></a><a class="category" href="ai.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 14.2 9.8 21.2 12l-7 2.2-2.2 7-2.2-7L2.8 12l7-2.2L12 2.8Z"/><path d="m19 2 .7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"/></svg></span><b>AI Universe</b><small>AI chat, image, video and voice</small></a><a class="category" href="apis.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12h5M8 15h8"/></svg></span><b>API Explorer</b><small>Useful public APIs, examples and developer resources</small></a><a class="category" href="apps.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></span><b>Apps Hub</b><small>Useful apps for daily life</small></a><a class="category" href="learning.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.5c3.8-1.3 6.9-.8 9.5 1.2v13c-2.6-2-5.7-2.5-9.5-1.2v-13Z"/><path d="M21.5 6.5c-3.8-1.3-6.9-.8-9.5 1.2v13c2.6-2 5.7-2.5 9.5-1.2v-13Z"/><path d="M6 10h2.5M6 13h3"/></svg></span><b>Learning Hub</b><small>Courses and practical skills</small></a><a class="category" href="guides.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4.5-1 10.8-10.8a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/><path d="m14.8 6.7 3 3M4 20l4.5-1"/></svg></span><b>Practical Guides</b><small>Choose tools and use them safely</small></a><a class="category" href="document-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.8h8l4.5 4.5v13.9H6z"/><path d="M14 2.8v5h4.5M9 12h6M9 15.5h6M9 19h4"/></svg></span><b>Document Tools</b><small>PDF and document utilities</small></a><a class="category" href="office-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><b>Office & Files</b><small>Excel, Word and file tools</small></a><a class="category" href="image-tools.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><b>Image Tools</b><small>Edit, resize and convert images</small></a><a class="category" href="everyday.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h2M14 19h2"/></svg></span><b>Everyday Tools</b><small>Simple tools for daily tasks</small></a><a class="category" href="prompts.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4-2.4 7.1-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z"/><path d="m19 2 .6 1.8L21.5 4.5l-1.9.7L19 7l-.6-1.8-1.9-.7 1.9-.7L19 2Z"/></svg></span><b>Prompt Library</b><small>Ideas for AI creativity</small></a><a class="category" href="showcase.html"><span class="caticon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 9.5 9.5-9.5 9.5L2.5 12 12 2.5Z"/><path d="m12 7 5 5-5 5-5-5 5-5Z"/></svg></span><b>Design Showcase</b><small>Visual ideas and inspiration</small></a></div></section>
 <section class="widefeature" id="prompts"><div><div class="eyebrow">Create something amazing</div><h2>Ideas start with a prompt.</h2><p>Explore creative prompts, discover new workflows and turn your imagination into something real.</p></div><a href="prompts.html">Explore prompt library ↗</a></section>
 <section class="section" id="how-it-works"><div class="sectionhead"><div><div class="eyebrow">A simple way to explore</div><h2>How MDS ORBIT works</h2><p>Start with a need, compare useful options and visit the provider directly.</p></div></div><div class="categorygrid"><div class="category"><span class="caticon">⌕</span><b>1. Search</b><small>Find a tool by name, category or the task you want to complete.</small></div><div class="category"><span class="caticon">◇</span><b>2. Understand</b><small>Read a short description and check the pricing label before opening a service.</small></div><div class="category"><span class="caticon">↗</span><b>3. Visit safely</b><small>Use the official provider link and review its terms, privacy and current plan details.</small></div></div></section><section class="section" id="about"><div class="sectionhead"><div><div class="eyebrow">About the platform</div><h2>A better way to explore the web.</h2></div></div><p style="max-width:760px;color:#9bacc3;line-height:1.8">MDS ORBIT is an independent digital discovery platform. We bring useful AI services, creative tools, websites, learning resources and entertainment destinations together in one organised place. Our goal is simple: help everyone discover something useful. Listings are independently curated and are not endorsements. Features and pricing can change, so always confirm details on the provider’s official website.</p></section>
 </main><footer class="footer"><div class="container footrow"><div><div class="footbrand">✳ MDS ORBIT</div><div>Discover more. Explore beyond.</div></div><div class="footlinks"><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div><div>© <span id="year"></span> MDS ORBIT. Independent discovery platform.</div></div></footer>
@@ -142,6 +142,7 @@ function logo(t){
 function card(t){let isSaved=saved.includes(t.name);return '<article class="tool"><div class="tooltop">'+logo(t)+'<div><div class="toolname">'+t.name+'</div><div class="toolcat">'+t.cat+'</div></div></div><p>'+t.desc+'</p><div class="toolbottom"><a class="visit" href="resource.html?tool='+encodeURIComponent(t.name)+'">Details ↗</a><div class="toolactions"><a class="visit" href="'+t.url+'" target="_blank" rel="noopener noreferrer">Official site ↗</a><span class="tag">'+(t.pricing||t.badge||'Explore')+'</span><button class="savebtn '+(isSaved?'saved':'')+'" aria-label="'+(isSaved?'Remove saved item':'Save item')+'" title="'+(isSaved?'Remove from saved':'Save for later')+'" onclick="toggleSave(\''+t.name+'\')">'+(isSaved?'♥':'♡')+'</button></div></div></article>'}
 const hubPages=[
 {name:'AI Universe',cat:'Platform',desc:'Open a category-based directory of AI assistants, image and video generators, voice tools, writing helpers and research services.',url:'ai.html',keys:'artificial intelligence chatbot image video voice writing research'},
+{name:'API Explorer',cat:'Developer',desc:'Discover public APIs, no-key examples, documentation and developer workflows for building useful digital projects.',url:'apis.html',keys:'api public rest json weather countries books github developer'},
 {name:'Apps Hub',cat:'Platform',desc:'Compare selected web, Android, iOS and desktop apps by category and supported platform before visiting the publisher.',url:'apps.html',keys:'mobile android ios desktop applications apps'},
 {name:'Learning Hub',cat:'Platform',desc:'Find learning resources for school subjects, English, computer basics, programming and online courses.',url:'learning.html',keys:'learn courses education english computer digital skills coding'},
 {name:'Document Tools',cat:'Platform',desc:'Open browser-based utilities for common PDF and document tasks. Check whether a tool processes files locally or uploads them.',url:'document-tools.html',keys:'pdf word document file upload convert merge split'},
@@ -153,7 +154,7 @@ const hubPages=[
 ];
 function hubCard(p){return '<article class="tool"><div class="tooltop"><span class="toollogo"><b>✳</b></span><div><div class="toolname">'+p.name+'</div><div class="toolcat">MDS ORBIT · '+p.cat+'</div></div></div><p>'+p.desc+'</p><div class="toolbottom"><a class="visit" href="'+p.url+'">Open section ↗</a></div></article>'}
 let globalSearchIndex=[],searchReady=false,searchFailures=[];
-const searchPages=['ai.html','apps.html','learning.html','category.html','resource.html','document-tools.html','office-tools.html','image-tools.html','everyday.html','showcase.html','prompts.html','guides.html','about.html','contact.html','privacy.html','terms.html'];
+const searchPages=['apis.html','ai.html','apps.html','learning.html','category.html','resource.html','document-tools.html','office-tools.html','image-tools.html','everyday.html','showcase.html','prompts.html','guides.html','about.html','contact.html','privacy.html','terms.html'];
 function cleanText(value){return (value||'').replace(/\s+/g,' ').trim()}
 function safeSearchUrl(href,page){
  try{const u=new URL(href,location.href);if(!['http:','https:'].includes(u.protocol))return '';return u.href}catch(e){return ''}
@@ -184,8 +185,8 @@ async function buildGlobalSearchIndex(){
  }));
  searchFailures=results.filter(x=>x.status==='rejected').map(x=>String(x.reason));
  const merged=[
-  ...tools.map(t=>({title:t.name,body:[t.desc,t.cat,t.pricing].filter(Boolean).join(' '),page:'Discover Digital Tools',url:t.url,type:'Tool'})),
-  ...hubPages.map(p=>({title:p.name,body:[p.desc,p.keys].filter(Boolean).join(' '),page:'ORBIT Hubs',url:p.url,type:'Hub'})),
+  ...tools.map(t=>({title:t.name,body:[t.desc,t.cat,t.pricing].filter(Boolean).join(' '),page:'Discover Digital Tools',url:t.url,type:'Tool',cat:t.cat})),
+  ...hubPages.map(p=>({title:p.name,body:[p.desc,p.keys].filter(Boolean).join(' '),page:'ORBIT Hubs',url:p.url,type:'Hub',cat:p.cat})),
   ...results.flatMap(x=>x.status==='fulfilled'?x.value:[])
  ];
  const unique=new Map();
@@ -210,6 +211,7 @@ function render(){
  ];
  let matches=source.filter(x=>{
   if(savedMode&&!saved.includes(x.title))return false;
+  if(active!=='All'&&String(x.cat||'').toLowerCase()!==active.toLowerCase())return false;
   const hay=(x.title+' '+x.body+' '+x.page+' '+x.type).toLowerCase();
   return !tokens.length?!savedMode:tokens.every(t=>hay.includes(t));
  });
@@ -223,7 +225,7 @@ function render(){
 }
 function setFilter(c){active=c;savedMode=false;render();document.getElementById('discover').scrollIntoView({behavior:'smooth'})}
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>setFilter(b.dataset.filter)));
-document.getElementById('searchInput').addEventListener('input',()=>{active='All';savedMode=false;render()});document.getElementById('searchBtn').addEventListener('click',()=>{active='All';savedMode=false;render();document.getElementById('discover').scrollIntoView({behavior:'smooth'})});
+document.getElementById('searchInput').addEventListener('input',()=>{savedMode=false;render()});document.getElementById('searchBtn').addEventListener('click',()=>{active='All';savedMode=false;render();document.getElementById('discover').scrollIntoView({behavior:'smooth'})});
 document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('searchInput').value=b.dataset.query;active='All';render();document.getElementById('discover').scrollIntoView({behavior:'smooth'})}));
 function toggleSave(name){saved=saved.includes(name)?saved.filter(x=>x!==name):[...saved,name];try{localStorage.setItem('orbitSaved',JSON.stringify(saved))}catch(e){}render();document.getElementById('latestGrid').innerHTML=tools.slice(0,4).map(card).join('');document.getElementById('popularGrid').innerHTML=[tools[0],tools[6],tools[1],tools[12]].map(card).join('')}
 function showSaved(){savedMode=!savedMode;active='All';document.getElementById('searchInput').value='';const toggle=document.getElementById('savedToggle');toggle.setAttribute('aria-pressed',String(savedMode));toggle.innerHTML=(savedMode?'↩ All tools':'♡ Saved')+' <span id="savedCount">'+saved.length+'</span>';render();document.getElementById('discover').scrollIntoView({behavior:'smooth'})}
@@ -249,68 +251,6 @@ if(menuButton&&menuPanel){
 
 document.getElementById('latestGrid').innerHTML=tools.slice(0,4).map(card).join('');document.getElementById('popularGrid').innerHTML=[tools[0],tools[6],tools[1],tools[12]].map(card).join('');document.getElementById('year').textContent=new Date().getFullYear();render();buildGlobalSearchIndex().then(render).catch(()=>{searchReady=true;render()});
 
-/* Reliable mobile menu + search recovery */
-(function(){
- const menu=document.getElementById('hamb'),panel=document.getElementById('navlinks');
- if(menu&&panel){
-  menu.onclick=function(ev){
-   ev.preventDefault();
-   const open=!panel.classList.contains('open');
-   panel.classList.toggle('open',open);
-   menu.setAttribute('aria-expanded',String(open));
-   menu.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
-  };
-  panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',function(){
-   panel.classList.remove('open');menu.setAttribute('aria-expanded','false');
-  }));
- }
- const input=document.getElementById('searchInput'),grid=document.getElementById('toolGrid');
- if(!input||!grid)return;
- const base=Array.isArray(tools)?tools.map(t=>({title:t.name,body:[t.desc,t.cat,t.pricing].filter(Boolean).join(' '),url:t.url,section:t.cat||'Tool'})):[];
- const hubs=Array.isArray(hubPages)?hubPages.map(p=>({title:p.name,body:[p.desc,p.keys,p.cat].filter(Boolean).join(' '),url:p.url,section:'ORBIT Hub'})):[];
- let all=[...base,...hubs],ready=false;
- const escape=s=>String(s||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
- function draw(){
-  const q=input.value.trim().toLowerCase(),words=q.split(/\s+/).filter(Boolean);
-  const found=all.filter(x=>!words.length||words.every(w=>(x.title+' '+x.body+' '+x.section).toLowerCase().includes(w)));
-  grid.innerHTML=found.slice(0,80).map(x=>{
-   let u;try{u=new URL(x.url,location.href)}catch(e){return ''}
-   if(!['https:','http:'].includes(u.protocol))return '';
-   const ext=u.origin!==location.origin;
-   return '<article class="tool search-result"><div class="tooltop">'+logo({name:x.title,domain:u.hostname,url:u.href,cat:x.section})+'<div><div class="toolname">'+escape(x.title)+'</div><div class="toolcat">'+escape(x.section)+'</div></div></div><p>'+escape((x.body||'').slice(0,180))+'</p><div class="toolbottom"><a class="visit" href="'+escape(u.href)+'" '+(ext?'target="_blank" rel="noopener noreferrer"':'')+'>'+(ext?'Official site':'Open in ORBIT')+' ↗</a></div></article>';
-  }).join('')||'<div class="empty">'+(ready?'No matching results. Try another word.':'Search tools are loading…')+'</div>';
-  const count=document.getElementById('resultCount');if(count)count.textContent=found.length+' results';
- }
- input.oninput=draw;
- const btn=document.getElementById('searchBtn');if(btn)btn.onclick=function(){draw();document.getElementById('discover')?.scrollIntoView({behavior:'smooth'})};
- document.querySelectorAll('[data-query]').forEach(b=>b.onclick=function(){input.value=b.getAttribute('data-query')||'';draw();document.getElementById('discover')?.scrollIntoView({behavior:'smooth'})});
- draw();
- Promise.allSettled(searchPages.map(async page=>{
-  const response=await fetch(new URL(page,location.href).href);
-  if(!response.ok)throw new Error(page);
-  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
-  doc.querySelectorAll('article,.tool-card,.resource-card,.app-card,.prompt-card,[data-search-item]').forEach(el=>{
-   const a=el.querySelector('a[href]');if(!a)return;
-   const title=(el.querySelector('h1,h2,h3,h4,.toolname,.name,.title')?.textContent||a.textContent||'').trim();
-   if(title)all.push({title,body:(el.textContent||'').trim(),url:new URL(a.getAttribute('href'),new URL(page,location.href)).href,section:page.replace('.html','')});
-  });
- })).then(()=>{const seen=new Set();all=all.filter(x=>{const k=x.title.toLowerCase()+'|'+x.url;if(seen.has(k))return false;seen.add(k);return true});ready=true;draw()}).catch(()=>{ready=true;draw()});
-})();
-
-
-(function(){const b=document.getElementById('hamb'),p=document.getElementById('navlinks');if(!b||!p)return;b.onclick=function(e){e.preventDefault();e.stopPropagation();const open=!p.classList.contains('open');p.classList.toggle('open',open);b.setAttribute('aria-expanded',open?'true':'false');};})();
-
-/* Capture the menu tap before older inline/duplicate handlers can override it */
-document.addEventListener('click',function(e){
- const button=e.target&&e.target.closest?e.target.closest('#hamb'):null;
- if(!button)return;
- e.preventDefault();e.stopPropagation();
- const panel=document.getElementById('navlinks');if(!panel)return;
- const opened=!panel.classList.contains('open');
- panel.classList.toggle('open',opened);
- button.setAttribute('aria-expanded',opened?'true':'false');
- button.setAttribute('aria-label',opened?'Close navigation menu':'Open navigation menu');
-},true);
 </script>
 <style>
 #mdsai-modal{display:none;position:fixed;inset:0;z-index:99999;background:rgba(2,6,18,.96);padding:clamp(6px,1.5vw,18px)}
