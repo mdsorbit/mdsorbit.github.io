@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1b">
+<meta name="description" content="Explore useful public APIs, free API examples, documentation and developer tools curated by MDS ORBIT.">
+<title>API Explorer — MDS ORBIT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080d19;--panel:#111d30;--line:#293d5c;--text:#eef4ff;--muted:#9aabc4;--blue:#6c9cff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#1c3760,transparent 55%),var(--bg);color:var(--text);font:14px Inter, sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 30px));margin:auto}
+header{height:66px;border-bottom:1px solid #ffffff18;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;background:#080d19eF;backdrop-filter:blur(14px);z-index:5}
+.brand{font:800 18px 'Plus Jakarta Sans';letter-spacing:-.5px}.brand span{color:#8db5ff}.back{border:1px solid var(--line);border-radius:9px;padding:9px 12px;color:#c7d8f4;font-size:12px}
+.hero{padding:54px 0 28px}.eyebrow{color:#8db5ff;text-transform:uppercase;font-size:10px;letter-spacing:1.6px;font-weight:800}.hero h1{font:800 clamp(36px,6vw,62px)/1.05 'Plus Jakarta Sans';letter-spacing:-2px;margin:14px 0}.hero h1 span{color:#8eb7ff}.hero p{color:var(--muted);max-width:740px;line-height:1.75}
+.search{width:100%;max-width:620px;padding:13px 15px;border:1px solid #3b5680;border-radius:11px;background:#101d31;color:white;outline:none;margin:12px 0 20px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter{border:1px solid var(--line);background:#101b2d;color:#bdcce2;border-radius:8px;padding:8px 12px;cursor:pointer}.filter.active{background:#1b3761;border-color:#5b8bf0;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#14233a,#0e1726);border:1px solid var(--line);border-radius:13px;padding:17px;display:flex;flex-direction:column;min-height:190px}.card h2{font:700 16px 'Plus Jakarta Sans';margin:0 0 8px}.card p{color:#a6b5ca;font-size:12px;line-height:1.65;margin:0 0 12px;flex:1}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 13px}.tag{border:1px solid #345075;border-radius:5px;padding:4px 7px;color:#a9c7f8;font-size:10px}.actions{display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid #ffffff12;padding-top:12px;font-size:12px;color:#91b5ff}.actions a:hover{color:white}.note{border:1px solid #2c4770;background:linear-gradient(110deg,#142846,#101a2a);border-radius:14px;padding:20px;margin:30px 0}.note p{color:#aabbd3;line-height:1.65}.note a{color:#9fc1ff;text-decoration:underline}.empty{padding:30px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--muted);grid-column:1/-1}
+footer{border-top:1px solid #ffffff15;margin-top:45px;padding:25px 0;color:#899bb5;font-size:11px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.grid{grid-template-columns:1fr}.hero{padding-top:38px}.card{min-height:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="brand" href="index.html">MDS <span>ORBIT</span> · API EXPLORER</a><a class="back" href="index.html">← Back to ORBIT</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Developer resources · Public API directory</div><h1>Build with <span>public APIs.</span></h1><p>Discover public data services and API documentation for experiments, prototypes and real projects. Start with the no-key examples, check each provider's current terms and rate limits, and never place private API keys in frontend JavaScript.</p>
+<input class="search" id="q" type="search" placeholder="Search APIs, categories or use cases…" aria-label="Search APIs">
+<div class="filters" id="filters"><button class="filter active" data-cat="All">All</button><button class="filter" data-cat="Weather">Weather</button><button class="filter" data-cat="Data">Public data</button><button class="filter" data-cat="Developer">Developer</button><button class="filter" data-cat="Books">Books</button><button class="filter" data-cat="Demo">Demo / testing</button></div></section>
+<section class="grid" id="grid" aria-live="polite"></section>
+<section class="note"><div class="eyebrow">Open-source developer workflow</div><h2>ECC — Everything Claude Code</h2><p>ECC is a separate MIT-licensed toolkit for coding agents. Its repository describes planning, test-driven development, implementation, review, verification and reusable skills. It is a developer workflow resource—not an API service and not a drop-in backend for this website.</p><p><a href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">Open official ECC repository ↗</a> · <a href="https://github.com/affaan-m/ECC#readme" target="_blank" rel="noopener noreferrer">Read installation and platform support ↗</a></p></section>
+<section class="note"><div class="eyebrow">Source directory</div><h2>Community-curated API catalogue</h2><p>This page uses the <a href="https://github.com/public-apis/public-apis" target="_blank" rel="noopener noreferrer">public-apis/public-apis repository ↗</a> as a discovery source. MDS ORBIT links to official provider documentation; it does not claim to own or guarantee third-party APIs.</p></section>
+</main>
+<footer><div class="wrap">MDS ORBIT · Verify API documentation, availability, licensing, privacy and usage limits before integrating any service.</div></footer>
+<script>
+const apis=[
+{name:"Open-Meteo",cat:"Weather",access:"No API key for open access",desc:"Weather forecasts and historical weather data for locations worldwide. Useful for weather cards and planning demos.",docs:"https://open-meteo.com/en/docs",example:"https://api.open-meteo.com/v1/forecast?latitude=28.0&longitude=82.0&current=temperature_2m,relative_humidity_2m,wind_speed_10m"},
+{name:"REST Countries",cat:"Data",access:"No API key",desc:"Country names, flags, capitals, regions, currencies and other country metadata for learning and directory projects.",docs:"https://restcountries.com/",example:"https://restcountries.com/v3.1/name/india"},
+{name:"GitHub REST API",cat:"Developer",access:"Public read endpoints; rate limits apply",desc:"Read public repository, issue, release and user data. Authenticated access is required for many write actions and higher limits.",docs:"https://docs.github.com/en/rest",example:"https://api.github.com/repos/mdsorbit/mdsorbit.github.io"},
+{name:"Open Library",cat:"Books",access:"Public endpoints; usage policy applies",desc:"Search book records and editions for reading lists, library demos and book discovery experiences.",docs:"https://openlibrary.org/developers/api",example:"https://openlibrary.org/search.json?q=india"},
+{name:"JSONPlaceholder",cat:"Demo",access:"No API key · fake sample data",desc:"A free fake REST API for practising fetch requests, UI states, pagination and CRUD-style demos. Not production data.",docs:"https://jsonplaceholder.typicode.com/guide/",example:"https://jsonplaceholder.typicode.com/posts/1"},
+{name:"DummyJSON",cat:"Demo",access:"No API key · sample data",desc:"Fake products, users, carts and posts for testing frontend screens and prototypes without a private database.",docs:"https://dummyjson.com/docs",example:"https://dummyjson.com/products/1"},
+{name:"Public APIs catalogue",cat:"Developer",access:"Repository directory",desc:"A community-maintained catalogue for discovering APIs across many categories. Check the provider's own site before use.",docs:"https://github.com/public-apis/public-apis",example:"https://github.com/public-apis/public-apis"}
+];
+let active="All";
+const grid=document.getElementById("grid"),q=document.getElementById("q");
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function draw(){const term=q.value.trim().toLowerCase();const rows=apis.filter(x=>(active==="All"||x.cat===active)&&(!term||(x.name+" "+x.cat+" "+x.access+" "+x.desc).toLowerCase().includes(term)));grid.innerHTML=rows.map(x=>'<article class="card"><h2>'+esc(x.name)+'</h2><div class="meta"><span class="tag">'+esc(x.cat)+'</span><span class="tag">'+esc(x.access)+'</span></div><p>'+esc(x.desc)+'</p><div class="actions"><a href="'+esc(x.docs)+'" target="_blank" rel="noopener noreferrer">Official docs ↗</a><a href="'+esc(x.example)+'" target="_blank" rel="noopener noreferrer">Example endpoint ↗</a></div></article>').join("")||'<div class="empty">No matching APIs. Try another search.</div>'}
+document.querySelectorAll("[data-cat]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.cat;document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));draw()}));q.addEventListener("input",draw);draw();
+</script>
+</body></html>
