@@ -199,7 +199,7 @@ async function loadOrbitResources(){
   const response=await fetch('data/resources.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Resource database could not be loaded ('+response.status+').');
   const data=await response.json();
-  if(!data||!Array.isArray(data.resources)||data.resources.length!==data.count)throw new Error('Resource database format is invalid.');
+  if(!data||!Array.isArray(data.resources))throw new Error('Resource database format is invalid.');
   tools=data.resources;
   document.querySelector('.stats .stat:first-child strong').textContent=String(tools.length);
   document.getElementById('latestGrid').innerHTML=tools.slice(0,4).map(card).join('');
