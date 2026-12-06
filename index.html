@@ -78,9 +78,29 @@ let active='All',saved=[],savedMode=false;
 try{const stored=JSON.parse(localStorage.getItem('orbitSaved')||'[]');if(Array.isArray(stored))saved=stored.filter(x=>typeof x==='string')}catch(e){saved=[];}
 function logo(t){
  const host=(t.domain||(()=>{try{return new URL(t.url).hostname}catch(e){return ''}})()).replace(/^www\./,'');
- const fallback='<b>'+String(t.name||'AI').slice(0,2).toUpperCase()+'</b>';
- const src='https://www.google.com/s2/favicons?domain='+encodeURIComponent(host)+'&sz=128';
- return '<span class="toollogo brand-logo"><img loading="eager" decoding="async" referrerpolicy="no-referrer" src="'+src+'" alt="'+String(t.name||'Tool').replace(/&/g,'&amp;').replace(/"/g,'&quot;')+' logo" onerror="this.onerror=null;this.style.display=\'none\';this.parentNode.insertAdjacentHTML(\'beforeend\',\''+fallback+'\')"></span>';
+ const brandSlugs={
+  'ChatGPT':'openai','Google Gemini':'googlegemini','Claude':'claude','Perplexity':'perplexity',
+  'Microsoft Copilot':'microsoftcopilot','DeepSeek':'deepseek','Canva':'canva','Figma':'figma',
+  'Photopea':'photopea','Adobe Express':'adobe','remove.bg':'removebg','iLovePDF':'ilovepdf',
+  'Notion':'notion','Google Translate':'googletranslate','DeepL Translate':'deepl',
+  'TinyWow':'tinywow','Khan Academy':'khanacademy','Coursera':'coursera','Duolingo':'duolingo',
+  'edX':'edx','YouTube':'youtube','Spotify':'spotify','itch.io':'itchdotio','Twitch':'twitch',
+  'Poe':'poe','Hugging Face':'huggingface','NotebookLM':'googlegemini','Character.AI':'characterai',
+  'Pixlr':'pixlr','Krita':'krita','Unsplash':'unsplash','Pexels':'pexels','Coolors':'coolors',
+  'Smallpdf':'smallpdf','PDF24 Tools':'pdf24','Google Drive':'googledrive','Trello':'trello',
+  'WeTransfer':'wetransfer','freeCodeCamp':'freecodecamp','MIT OpenCourseWare':'mit',
+  'OpenLearn':'theopenuniversity','BBC Learning English':'bbc','Internet Archive':'internetarchive',
+  'TED':'ted','SoundCloud':'soundcloud','Board Game Arena':'boardgamearena',
+  'Mistral Le Chat':'mistralai','OpenRouter':'openrouter','Vectr':'vectr','SVG Repo':'svgrepo',
+  'Tally':'tally','Excalidraw':'excalidraw','GCFGlobal':'gcfglobal'
+ };
+ const slug=brandSlugs[t.name];
+ const primary=slug?'https://cdn.simpleicons.org/'+slug:'';
+ const fallback='https://icon.horse/icon/'+encodeURIComponent(host);
+ const src=primary||fallback;
+ const alt=String(t.name||'Tool').replace(/&/g,'&amp;').replace(/"/g,'&quot;');
+ const onerror=primary?"this.onerror=null;this.src='"+fallback+"'":"this.onerror=null;this.style.display='none'";
+ return '<span class="toollogo brand-logo"><img loading="eager" decoding="async" referrerpolicy="no-referrer" src="'+src+'" alt="'+alt+' logo" onerror="'+onerror+'"></span>';
 }
 function card(t){let isSaved=saved.includes(t.name);return '<article class="tool"><div class="tooltop">'+logo(t)+'<div><div class="toolname">'+t.name+'</div><div class="toolcat">'+t.cat+'</div></div></div><p>'+t.desc+'</p><div class="toolbottom"><a class="visit" href="resource.html?tool='+encodeURIComponent(t.name)+'">Details ↗</a><div class="toolactions"><a class="visit" href="'+t.url+'" target="_blank" rel="noopener noreferrer">Official site ↗</a><span class="tag">'+(t.pricing||t.badge||'Explore')+'</span><button class="savebtn '+(isSaved?'saved':'')+'" aria-label="'+(isSaved?'Remove saved item':'Save item')+'" title="'+(isSaved?'Remove from saved':'Save for later')+'" onclick="toggleSave(\''+t.name+'\')">'+(isSaved?'♥':'♡')+'</button></div></div></article>'}
 const hubPages=[
