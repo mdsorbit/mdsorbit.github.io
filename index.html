@@ -162,7 +162,9 @@ function searchCard(x){
  const external=new URL(url).origin!==location.origin;
  const title=escapeSearchHtml(x.title),body=escapeSearchHtml((x.body||'').slice(0,190));
  const page=escapeSearchHtml(x.page),type=escapeSearchHtml(x.type);
- return '<article class="tool search-result"><div class="tooltop"><span class="toollogo"><b>'+escapeSearchHtml((x.title||'OR').slice(0,2).toUpperCase())+'</b></span><div><div class="toolname">'+title+'</div><div class="toolcat">'+type+' · '+page+'</div></div></div><p>'+body+'</p><div class="toolbottom"><a class="visit" href="'+escapeSearchHtml(url)+'" '+(external?'target="_blank" rel="noopener noreferrer"':'')+'>'+(external?'Official site':'Open in ORBIT')+' ↗</a></div></article>';
+ const resource=tools.find(t=>t.name===x.title);
+ const mark=resource?logo(resource):'<span class="toollogo"><b>'+escapeSearchHtml((x.title||'OR').slice(0,2).toUpperCase())+'</b></span>';
+ return '<article class="tool search-result"><div class="tooltop">'+mark+'<div><div class="toolname">'+title+'</div><div class="toolcat">'+type+' · '+page+'</div></div></div><p>'+body+'</p><div class="toolbottom"><a class="visit" href="'+escapeSearchHtml(url)+'" '+(external?'target="_blank" rel="noopener noreferrer"':'')+'>'+(external?'Official site':'Open in ORBIT')+' ↗</a></div></article>';
 }
 function render(){
  const input=document.getElementById('searchInput');
